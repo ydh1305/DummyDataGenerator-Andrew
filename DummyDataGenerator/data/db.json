@@ -1,0 +1,438 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Lee Siwoo",
+      "email": "leesiwoo2707@daum.net",
+      "age": 61,
+      "phone": "010-4801-5227",
+      "created_at": "2026-06-12T11:31:45"
+    },
+    {
+      "id": 2,
+      "name": "Lee Jiyeon",
+      "email": "leejiyeon6042@daum.net",
+      "age": 18,
+      "phone": "010-6054-8173",
+      "created_at": "2026-06-12T11:31:45"
+    },
+    {
+      "id": 3,
+      "name": "Han Jiyeon",
+      "email": "hanjiyeon9710@daum.net",
+      "age": 41,
+      "phone": "010-5537-3361",
+      "created_at": "2026-06-12T11:31:45"
+    },
+    {
+      "id": 4,
+      "name": "Lim Daeun",
+      "email": "limdaeun3014@yahoo.com",
+      "age": 54,
+      "phone": "010-3155-3553",
+      "created_at": "2026-06-12T11:31:45"
+    },
+    {
+      "id": 5,
+      "name": "Shin Seoyeon",
+      "email": "shinseoyeon317@naver.com",
+      "age": 27,
+      "phone": "010-3113-2775",
+      "created_at": "2026-06-12T11:31:45"
+    },
+    {
+      "id": 6,
+      "name": "Yoon Junseo",
+      "email": "yoonjunseo5520@outlook.com",
+      "age": 34,
+      "phone": "010-9717-3720",
+      "created_at": "2026-06-12T11:31:45"
+    },
+    {
+      "id": 7,
+      "name": "Hwang Seoyeon",
+      "email": "hwangseoyeon5112@gmail.com",
+      "age": 37,
+      "phone": "010-5875-6650",
+      "created_at": "2026-06-12T11:31:45"
+    },
+    {
+      "id": 8,
+      "name": "Cho Taeyang",
+      "email": "chotaeyang4320@naver.com",
+      "age": 50,
+      "phone": "010-7798-5645",
+      "created_at": "2026-06-12T11:31:45"
+    },
+    {
+      "id": 9,
+      "name": "Oh Minjae",
+      "email": "ohminjae4836@yahoo.com",
+      "age": 40,
+      "phone": "010-2826-6824",
+      "created_at": "2026-06-12T11:31:45"
+    },
+    {
+      "id": 10,
+      "name": "Hwang Doyun",
+      "email": "hwangdoyun8103@yahoo.com",
+      "age": 25,
+      "phone": "010-5073-4545",
+      "created_at": "2026-06-12T11:31:45"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Classic Face Cream",
+      "category": "Electronics",
+      "price": 156500.00,
+      "stock": 235,
+      "description": "[Electronics] Classic Face Cream"
+    },
+    {
+      "id": 2,
+      "name": "Eco Snack Pack",
+      "category": "Furniture",
+      "price": 94400.00,
+      "stock": 186,
+      "description": "[Furniture] Eco Snack Pack"
+    },
+    {
+      "id": 3,
+      "name": "Smart Jacket",
+      "category": "Sports",
+      "price": 382200.00,
+      "stock": 26,
+      "description": "[Sports] Smart Jacket"
+    },
+    {
+      "id": 4,
+      "name": "Basic Laptop",
+      "category": "Electronics",
+      "price": 276000.00,
+      "stock": 144,
+      "description": "[Electronics] Basic Laptop"
+    },
+    {
+      "id": 5,
+      "name": "Basic Laptop",
+      "category": "Sports",
+      "price": 89500.00,
+      "stock": 197,
+      "description": "[Sports] Basic Laptop"
+    },
+    {
+      "id": 6,
+      "name": "Classic Puzzle Set",
+      "category": "Books",
+      "price": 10900.00,
+      "stock": 229,
+      "description": "[Books] Classic Puzzle Set"
+    },
+    {
+      "id": 7,
+      "name": "Elite Notebook",
+      "category": "Toys",
+      "price": 241700.00,
+      "stock": 364,
+      "description": "[Toys] Elite Notebook"
+    },
+    {
+      "id": 8,
+      "name": "Elite Face Cream",
+      "category": "Electronics",
+      "price": 207300.00,
+      "stock": 317,
+      "description": "[Electronics] Elite Face Cream"
+    },
+    {
+      "id": 9,
+      "name": "Smart Sneakers",
+      "category": "Electronics",
+      "price": 486500.00,
+      "stock": 50,
+      "description": "[Electronics] Smart Sneakers"
+    },
+    {
+      "id": 10,
+      "name": "Pro Face Cream",
+      "category": "Books",
+      "price": 39200.00,
+      "stock": 72,
+      "description": "[Books] Pro Face Cream"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "user_id": 6,
+      "product_id": 6,
+      "quantity": 2,
+      "total_price": 125800.00,
+      "status": "shipped",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 2,
+      "user_id": 7,
+      "product_id": 9,
+      "quantity": 1,
+      "total_price": 44100.00,
+      "status": "cancelled",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 3,
+      "user_id": 3,
+      "product_id": 5,
+      "quantity": 7,
+      "total_price": 170600.00,
+      "status": "confirmed",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 4,
+      "user_id": 6,
+      "product_id": 4,
+      "quantity": 4,
+      "total_price": 173400.00,
+      "status": "shipped",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "product_id": 3,
+      "quantity": 2,
+      "total_price": 20200.00,
+      "status": "pending",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 6,
+      "user_id": 5,
+      "product_id": 2,
+      "quantity": 6,
+      "total_price": 92100.00,
+      "status": "delivered",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 7,
+      "user_id": 8,
+      "product_id": 5,
+      "quantity": 9,
+      "total_price": 154800.00,
+      "status": "confirmed",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 8,
+      "user_id": 3,
+      "product_id": 6,
+      "quantity": 1,
+      "total_price": 183100.00,
+      "status": "cancelled",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 9,
+      "user_id": 5,
+      "product_id": 7,
+      "quantity": 9,
+      "total_price": 195800.00,
+      "status": "shipped",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 10,
+      "user_id": 6,
+      "product_id": 6,
+      "quantity": 9,
+      "total_price": 81100.00,
+      "status": "confirmed",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 11,
+      "user_id": 3,
+      "product_id": 5,
+      "quantity": 6,
+      "total_price": 78100.00,
+      "status": "pending",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 12,
+      "user_id": 5,
+      "product_id": 4,
+      "quantity": 2,
+      "total_price": 50100.00,
+      "status": "cancelled",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 13,
+      "user_id": 9,
+      "product_id": 2,
+      "quantity": 10,
+      "total_price": 134900.00,
+      "status": "delivered",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 14,
+      "user_id": 7,
+      "product_id": 10,
+      "quantity": 1,
+      "total_price": 171700.00,
+      "status": "pending",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 15,
+      "user_id": 9,
+      "product_id": 7,
+      "quantity": 3,
+      "total_price": 93100.00,
+      "status": "cancelled",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 16,
+      "user_id": 7,
+      "product_id": 9,
+      "quantity": 3,
+      "total_price": 157000.00,
+      "status": "pending",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 17,
+      "user_id": 3,
+      "product_id": 8,
+      "quantity": 7,
+      "total_price": 150000.00,
+      "status": "shipped",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 18,
+      "user_id": 6,
+      "product_id": 8,
+      "quantity": 10,
+      "total_price": 17900.00,
+      "status": "cancelled",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 19,
+      "user_id": 9,
+      "product_id": 4,
+      "quantity": 8,
+      "total_price": 196500.00,
+      "status": "shipped",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 20,
+      "user_id": 10,
+      "product_id": 5,
+      "quantity": 2,
+      "total_price": 85000.00,
+      "status": "pending",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 21,
+      "user_id": 1,
+      "product_id": 4,
+      "quantity": 9,
+      "total_price": 87500.00,
+      "status": "delivered",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 22,
+      "user_id": 3,
+      "product_id": 6,
+      "quantity": 5,
+      "total_price": 15700.00,
+      "status": "shipped",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 23,
+      "user_id": 5,
+      "product_id": 2,
+      "quantity": 3,
+      "total_price": 75000.00,
+      "status": "pending",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 24,
+      "user_id": 8,
+      "product_id": 8,
+      "quantity": 1,
+      "total_price": 35300.00,
+      "status": "shipped",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 25,
+      "user_id": 8,
+      "product_id": 1,
+      "quantity": 10,
+      "total_price": 194900.00,
+      "status": "cancelled",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 26,
+      "user_id": 2,
+      "product_id": 10,
+      "quantity": 2,
+      "total_price": 161400.00,
+      "status": "delivered",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 27,
+      "user_id": 5,
+      "product_id": 6,
+      "quantity": 9,
+      "total_price": 153900.00,
+      "status": "cancelled",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 28,
+      "user_id": 4,
+      "product_id": 9,
+      "quantity": 6,
+      "total_price": 57200.00,
+      "status": "cancelled",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 29,
+      "user_id": 2,
+      "product_id": 4,
+      "quantity": 1,
+      "total_price": 111000.00,
+      "status": "delivered",
+      "created_at": "2026-06-12T11:32:00"
+    },
+    {
+      "id": 30,
+      "user_id": 9,
+      "product_id": 10,
+      "quantity": 4,
+      "total_price": 158700.00,
+      "status": "confirmed",
+      "created_at": "2026-06-12T11:32:00"
+    }
+  ]
+}
